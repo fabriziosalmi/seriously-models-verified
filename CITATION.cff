@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+type: software
+message: "If you use seriously-models-verified in research, benchmarks, or production documentation, please cite it as below."
+title: "seriously-models-verified"
+abstract: "Source-verified audit of frontier LLM benchmark reporting (2021-2026): every number is a verbatim quote on a pinned primary source page"
+authors:
+  - family-names: "Salmi"
+    given-names: "Fabrizio"
+    alias: "fabriziosalmi"
+repository-code: "https://github.com/fabriziosalmi/seriously-models-verified"
+url: "https://github.com/fabriziosalmi/seriously-models-verified"
+license: "MIT"
+keywords:
+  - "python"
+  - "artificial-intelligence"
+  - "llm"
+  - "developer-tools"
+  - "cybersecurity"
+  - "security-tooling"
+  - "benchmark"
+  - "evaluation"
+  - "open-source"
